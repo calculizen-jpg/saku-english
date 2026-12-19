@@ -21,7 +21,7 @@
 
 ## 📥 安装
 
-1. 前往 [Releases](https://github.com/calculizen-jpg/saku-english/releases) 下载 `Saku-v3.0.0-英语学习版.apk`。
+1. 前往 [Releases](https://github.com/calculizen-jpg/saku-english/releases) 下载 `Saku-v3.0.0-English.apk`。
 2. 在手机上安装（如系统提示，请允许「安装未知来源应用」）。
 3. 打开 Saku，按引导连接 AnkiDroid 并选择牌组；在桌面添加「Saku 单词卡」小部件。
 

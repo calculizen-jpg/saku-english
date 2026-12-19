@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Saku 单词卡</string>
+    <string name="widget_description">Saku 单词小部件：大字清晰显示单词、音标、中文释义，显示答案后可看例句</string>
+    <string name="notification_channel_name">Saku 待复习卡片</string>
+    <string name="notification_channel_description">在锁屏与息屏显示中展示当前待复习的单词卡片</string>
+    <string name="all_caught_up">🎉 全部完成！没有到期卡片。</string>
+    <string name="cards_due">你有 %d 张卡片到期</string>
+    <string name="review_now">立即复习</string>
+    <string name="snooze">延后 1 小时</string>
+    <string name="show_answer">显示答案</string>
+    <string name="close">关闭</string>
+    <string name="cards_remaining">还剩 %d 张卡片</string>
+    <string name="again">重来</string>
+    <string name="hard">困难</string>
+    <string name="good">记得</string>
+    <string name="easy">简单</string>
+    <string name="ankidroid_not_installed">请安装 AnkiDroid 以开始使用</string>
+    <string name="api_permission_needed">点按以授予 AnkiDroid API 权限</string>
+    <string name="service_enabled">锁屏卡片服务正在运行</string>
+    <string name="service_disabled">锁屏卡片服务已停止</string>
+    <string name="settings_title">Saku 设置</string>
+    <string name="select_decks">选择卡组</string>
+    <string name="update_frequency">更新频率</string>
+    <string name="snooze_duration">延后时长</string>
+    <string name="ankidroid_status">AnkiDroid 状态</string>
+    <string name="connected">已连接</string>
+    <string name="not_connected">未连接</string>
+    <string name="fgs_special_use_subtype">用于锁屏与息屏显示的单词卡小部件服务</string>
+</resources>

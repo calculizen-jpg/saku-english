@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1E1E1E"
+    android:padding="12dp">
+
+    <!-- FRONT STATE (Question) -->
+    <LinearLayout
+        android:id="@+id/layout_exp_front"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:visibility="visible">
+
+        <!-- Top Review Counts: 15 17 21 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="4dp"
+            android:paddingBottom="6dp">
+
+            <TextView
+                android:id="@+id/tv_exp_front_count_new"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15"
+                android:textColor="#5C8AFF"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_exp_front_count_learn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="17"
+                android:textColor="#E06C75"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_exp_front_count_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="21"
+                android:textColor="#98C379"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Big Target Kanji -->
+        <TextView
+            android:id="@+id/tv_exp_front_kanji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="九"
+            android:textColor="@android:color/white"
+            android:textSize="44sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:layout_marginTop="8dp" />
+
+        <!-- Example Sentence Prompt -->
+        <TextView
+            android:id="@+id/tv_exp_front_sentence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Nine players make up a baseball team."
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="12dp"
+            android:maxLines="3"
+            android:ellipsize="end" />
+
+        <!-- Show Answer Button -->
+        <TextView
+            android:id="@+id/btn_exp_front_show_answer"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:gravity="center"
+            android:text="显示答案"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:background="@drawable/bg_button_ease" />
+    </LinearLayout>
+
+    <!-- BACK STATE (Answer Revealed) -->
+    <LinearLayout
+        android:id="@+id/layout_exp_back"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:visibility="gone">
+
+        <!-- Top Review Counts -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="4dp"
+            android:paddingBottom="4dp">
+
+            <TextView
+                android:id="@+id/tv_exp_back_count_new"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15"
+                android:textColor="#5C8AFF"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_exp_back_count_learn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="17"
+                android:textColor="#E06C75"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_exp_back_count_review"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="21"
+                android:textColor="#98C379"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Furigana above Kanji -->
+        <TextView
+            android:id="@+id/tv_exp_back_furigana"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="nine"
+            android:textColor="#DDDDDD"
+            android:textSize="14sp"
+            android:layout_marginTop="2dp" />
+
+        <!-- Big Target Kanji -->
+        <TextView
+            android:id="@+id/tv_exp_back_kanji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="九"
+            android:textColor="@android:color/white"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:fontFamily="serif" />
+
+        <!-- English Meaning -->
+        <TextView
+            android:id="@+id/tv_exp_back_meaning"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="九"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="2dp" />
+
+        <!-- Rendered Furigana Sentence Canvas (Pixel-perfect aligned) -->
+        <ImageView
+            android:id="@+id/iv_exp_back_sentence_canvas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:adjustViewBounds="true"
+            android:visibility="gone" />
+
+        <!-- Aligned Furigana Line for Sentence (Fallback) -->
+        <TextView
+            android:id="@+id/tv_exp_back_example_furigana"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="nine play-ers make up a team"
+            android:textColor="#51CF66"
+            android:textSize="11sp"
+            android:layout_marginTop="8dp"
+            android:maxLines="1" />
+
+        <!-- Sentence Line -->
+        <TextView
+            android:id="@+id/tv_exp_back_example_sentence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Nine players make up a baseball team."
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <!-- English Sentence Translation -->
+        <TextView
+            android:id="@+id/tv_exp_back_example_trans"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="棒球比赛每队有九名球员。"
+            android:textColor="#CCCCCC"
+            android:textSize="13sp"
+            android:layout_marginTop="3dp"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <!-- Action Buttons: Again, Hard, Good, Open Anki -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/btn_exp_back_again"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:gravity="center"
+                android:text="重来"
+                android:textColor="#FF6B6B"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_ease" />
+
+            <TextView
+                android:id="@+id/btn_exp_back_good"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:gravity="center"
+                android:text="记得"
+                android:textColor="#51CF66"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_ease" />
+
+            <TextView
+                android:id="@+id/btn_exp_back_open_anki"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.2"
+                android:gravity="center"
+                android:text="打开 Anki"
+                android:textColor="#74C0FC"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_ease" />
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>
